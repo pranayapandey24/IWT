@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Admission Form Validation</title>
+</head>
+<body bgcolor="BlanchedAlmond">
+ <header align="center">
+  <h1>Chitkara University - CSE Department (G-15)</h1>
+  <h2><u>Admission Form with Validation</u></h2>
+ </header>
+ <hr>
+ <form>
+  <fieldset>
+   <legend><b>Personal Details</b></legend>
+   <table cellpadding="8">
+    <tr>
+     <td>Full Name:</td>
+     <td><input type="text" name="fullname" value="Pranaya Pandey" pattern="[A-Za-z ]{3,40}" required></td>
+    </tr>
+    <tr>
+     <td>Email Address:</td>
+     <td><input type="email" name="email" value="pranaya0313.becse26@chitkara.edu.in" required></td>
+    </tr>
+    <tr>
+     <td>Application ID:</td>
+     <td><input type="text" name="application" value="2610990313" pattern="[A-Za-z0-9]{5,12}" required></td>
+    </tr>
+   </table>
+  </fieldset>
+  <br>
+  <fieldset>
+   <legend><b>Skills & Hobbies</b></legend>
+   <input type="checkbox" name="hobby" value="singing" checked> Singing
+   <input type="checkbox" name="hobby" value="dancing" checked> Dancing
+   <input type="checkbox" name="hobby" value="coding" checked> Coding
+  </fieldset>
+  <br>
+  <center>
+   <input type="submit" value="Submit Form"> &nbsp;&nbsp;
+   <input type="reset" value="Clear Form">
+  </center>
+ </form>
+</body>
+</html>
