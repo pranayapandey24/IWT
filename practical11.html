@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile - Pranaya (2610990843, G-15)</title>
+
+  <link rel="stylesheet" href="profile.css">
+
+  <style>
+    h2 {
+      color: #1d4e89;
+      border-bottom: 2px solid #bfdbfe;
+      padding-bottom: 5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #2563eb;
+      display: inline-block;
+    }
+
+    h3, h4 {
+      color: #0f172a;
+      margin: 3px 0;
+    }
+
+    .profile-sec code {
+      background: #e0e7ff;
+      color: #1e3a8a;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-weight: bold;
+      border: 1px solid #c7d2fe;
+    }
+
+    a[target="_blank"] {
+      color: #be123c;
+      font-weight: bold;
+      text-decoration: none;
+      padding: 1px 4px;
+      border-radius: 3px;
+      background: #fff1f2;
+    }
+
+    a:hover {
+      text-decoration: underline wavy;
+      color: #1d4e89;
+      background: #eff6ff;
+    }
+
+    .intro::first-letter {
+      float: left;
+      font-size: 2.1em;
+      line-height: 0.95;
+      padding-right: 7px;
+      font-weight: bold;
+      color: #1d4e89;
+    }
+
+    .spec-demo {
+      color: #475569;
+    }
+
+    .spec-class {
+      color: #15803d;
+      font-weight: bold;
+      border-left: 4px solid #16a34a;
+      background: linear-gradient(90deg, #f0fdf4 0%, #ffffff 100%);
+    }
+
+    p.spec-combined {
+      color: #0369a1;
+      font-weight: bold;
+      border-left: 4px solid #0284c7;
+      background: linear-gradient(90deg, #f0f9ff 0%, #ffffff 100%);
+    }
+
+    #spec-id {
+      color: #6b21a8;
+      font-weight: bold;
+      background: linear-gradient(90deg, #faf5ff 0%, #ffffff 100%);
+      border-left: 4px solid #9333ea;
+    }
+
+    .inherit-parent {
+      color: #1d4e89;
+      font-family: Georgia, "Times New Roman", serif;
+      background: linear-gradient(135deg, #eff6ff 0%, #e0f2fe 100%);
+      border-left: 4px solid #1d4e89;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Student Profile - Pranaya</h1>
+    <p class="tagline">B.E. Computer Science &amp; Engineering (CSE) &bull; Roll No: 2610990843 &bull; Group: G-15</p>
+    <div class="meta-pills">
+      <span class="pill">Chitkara University, Punjab</span>
+      <span class="pill">Roll No: 2610990843</span>
+      <span class="pill">Group G-15</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="profile-sec">
+      <h2>1. Student Overview &amp; CSS Inclusion Methods</h2>
+      <div class="grid">
+        <p class="cell span2 intro">
+          Welcome to the student profile of <strong>Pranaya</strong> (Roll No: <strong>2610990843</strong>, Group: <strong>G-15</strong>). The main grid layout and print styles are loaded from <code>profile.css</code>, while headings, links, and this drop-cap are styled inside the <code>&lt;style&gt;</code> tag.
+        </p>
+        <p class="cell accent-card">
+          <strong>Creative &amp; Tech Profile:</strong> B.E. CSE student in Group G-15 with interests in web development, singing, and dancing.
+        </p>
+        <p class="cell" style="background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); color: #78350f; border-left: 4px solid #d97706;">
+          <strong>Inline CSS:</strong> Applied directly inside the <code>style</code> attribute on this box. It gets the highest priority.
+        </p>
+      </div>
+    </section>
+
+    <section class="profile-sec">
+      <h2>2. CSS Selectors (Element, Class, ID, Attribute &amp; Combined)</h2>
+      <div class="grid">
+        <p class="cell"><strong>Element (<code>p</code>):</strong> Applies styles to every paragraph tag on the page.</p>
+        <p class="cell highlight-card"><strong>Class (<code>.highlight-card</code>):</strong> Reusable class style applied to selected cards.</p>
+        <p class="cell" id="student-badge"><strong>ID (<code>#student-badge</code>):</strong> Unique ID used for Roll No. 2610990843.</p>
+        <p class="cell"><strong>Attribute (<code>a[target="_blank"]</code>):</strong> Styles <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">MDN CSS Docs</a> on hover.</p>
+        <div class="cell span2 accent-card">
+          <strong>Group Selector (<code>h3, h4</code>):</strong> Styles multiple headings together:
+          <h3>Course: B.E. CSE</h3>
+          <h4>University: Chitkara University, Punjab</h4>
+        </div>
+        <p class="cell span2">
+          <strong>Descendant Selector (<code>.profile-sec code</code>):</strong> Styles only <code>&lt;code&gt;</code> tags inside <code>.profile-sec</code> without changing code tags outside it.
+        </p>
+      </div>
+    </section>
+
+    <section class="profile-sec">
+      <h2>3. CSS Specificity Hierarchy</h2>
+      <div class="grid">
+        <p class="cell spec-demo">
+          <strong>1. Element Selector (<code>p</code>):</strong> Lowest priority; gets overridden if a class, ID, or inline style matches.
+        </p>
+        <p class="cell spec-demo spec-class">
+          <strong>2. Class Selector (<code>.spec-class</code>):</strong> Stronger than element selectors; styles text in green.
+        </p>
+        <p class="cell spec-demo spec-class spec-combined">
+          <strong>3. Combined (<code>p.spec-combined</code>):</strong> Element + class beats a single class selector; styles text in blue.
+        </p>
+        <p class="cell spec-demo spec-class" id="spec-id">
+          <strong>4. ID Selector (<code>#spec-id</code>):</strong> Beats all classes and element tags; only inline CSS can override it.
+        </p>
+      </div>
+    </section>
+
+    <section class="profile-sec">
+      <h2>4. CSS Inheritance (Inherited vs. Non-Inherited)</h2>
+      <div class="grid">
+        <div class="cell span2 inherit-parent">
+          <strong>Parent Container (<code>.inherit-parent</code> - Georgia font, Blue text):</strong>
+          <p class="cell child-card" style="margin-top: 6px;">
+            This child <code>&lt;p&gt;</code> automatically inherits <code>font-family: Georgia</code> and the blue text color from its parent without declaring them again.
+          </p>
+        </div>
+        <div class="cell span2">
+          <strong>Non-Inherited Properties:</strong>
+          <p class="cell child-card" style="margin-top: 6px; color: #b91c1c; font-family: Arial, sans-serif;">
+            This child <code>&lt;p&gt;</code> overrides the parent styles with its own red text color and Arial font, demonstrating that some properties do not inherit automatically.
