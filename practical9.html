@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="description" content="Accessible Student Hub for Chitkara University CSE students.">
+ <title>Accessible Student Hub | Chitkara University</title>
+</head>
+<body bgcolor="#FFF8EE">
+<header>
+ <table width="100%" bgcolor="#70243C" cellpadding="12">
+  <tr>
+   <td align="center">
+    <font color="white">
+     <h1>CHITKARA UNIVERSITY</h1>
+     <h2>Accessible Student Hub - Group G-15</h2>
+     <p>Empowering Every Student with Inclusive Web Access!</p>
+    </font>
+   </td>
+  </tr>
+ </table>
+</header>
+<nav aria-label="Main Navigation" align="center">
+ <h3>
+  <a href="#main-content" accesskey="1">Skip to Content</a> | 
+  <a href="#home" accesskey="2">Home</a> | 
+  <a href="#courses" accesskey="3">Courses</a> | 
+  <a href="#accessibility-form" accesskey="4">Feedback</a>
+ </h3>
+</nav>
+<hr>
+<main id="main-content">
+ <section id="home" tabindex="0">
+  <h2><font color="#70243C">Welcome to the Accessible Student Portal</font></h2>
+  <p>Designed with semantic elements, full keyboard navigation support, and descriptive ARIA labels to ensure usability for all students, including screen-reader users.</p>
+  <img src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/2026/about/ChAISE-pic.webp" alt="Group of students collaborating on modern computer systems in a university lab" width="220" height="130">
+ </section>
+ <hr>
+ <section id="courses" tabindex="0">
+  <h2><font color="#70243C">Accessible Course Listing</font></h2>
+  <table border="1" cellpadding="8" cellspacing="0" width="100%">
+   <caption>Table showing available CSE courses and learning materials with direct access links.</caption>
+   <tr bgcolor="#E8C6CF">
+    <th scope="col">Programme</th>
+    <th scope="col">Learning Focus</th>
+    <th scope="col">Action Link</th>
+   </tr>
+   <tr>
+    <td>B.Tech Computer Science & Engineering</td>
+    <td>Core Programming & Advanced Technologies</td>
+    <td><a href="https://www.chitkara.edu.in/cse/" aria-label="Explore B.Tech CSE Department Curriculum">Explore Curriculum</a></td>
+   </tr>
+   <tr>
+    <td>Internet & Web Technologies</td>
+    <td>Semantic HTML5, Accessible Forms & UI/UX</td>
+    <td><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development" aria-label="Learn Web Development on MDN Web Docs">Learn Web Dev</a></td>
+   </tr>
+  </table>
+ </section>
+ <hr>
+ <section id="accessibility-form" tabindex="0">
+  <h2><font color="#70243C">Accessibility Feedback Portal</font></h2>
+  <p>Please let us know if you encounter any accessibility issues on this student portal.</p>
+  <form action="#" method="post">
+   <fieldset>
+    <legend><b>Feedback Details</b></legend>
+    <br>
+    <label for="username"><b>Your Full Name:</b></label><br>
+    <input type="text" id="username" name="username" placeholder="Enter your full name" aria-required="true" required><br><br>
+    
+    <label for="useremail"><b>Email Address:</b></label><br>
+    <input type="email" id="useremail" name="useremail" placeholder="name@example.com" aria-required="true" required><br><br>
+    
+    <label for="feedback-category"><b>Issue Category:</b></label><br>
+    <select id="feedback-category" name="category" aria-required="true" required>
+     <option value="">-- Select Issue Type --</option>
+     <option value="navigation">Keyboard Navigation</option>
+     <option value="contrast">Color Contrast</option>
+     <option value="screenreader">Screen Reader Compatibility</option>
+     <option value="other">Other Feedback</option>
+    </select><br><br>
+    
+    <label for="comments"><b>Detailed Comments:</b></label><br>
+    <textarea id="comments" name="comments" rows="4" cols="45" placeholder="Describe the accessibility concern..." aria-label="Detailed Comments"></textarea><br><br>
+    
+    <button type="submit">Submit Feedback</button>
+    <button type="reset">Clear Form</button>
+   </fieldset>
+  </form>
+ </section>
+</main>
+<hr>
+<footer>
+ <table width="100%" bgcolor="#70243C" cellpadding="10">
+  <tr>
+   <td align="center">
+    <font color="white">
+     <h3>Chitkara University School of Engineering and Technology</h3>
+     <p>Department of Computer Science & Engineering (Group G-15)</p>
+     <p>Student: Pranaya pandey | Roll No: 2610990843</p>
+     <p>Email: <a href="mailto:pranaya0843.becse26@chitkara.edu.in"><font color="white">pranaya0843.becse26@chitkara.edu.in</font></a></p>
+     <small>Copyright &copy; 2026 Accessible Student Hub. All Rights Reserved.</small>
+    </font>
+   </td>
+  </tr>
+ </table>
+</footer>
+</body>
+</html>
