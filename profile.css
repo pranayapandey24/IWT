@@ -1,0 +1,242 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+  color: #1e293b;
+  background: linear-gradient(180deg, #dbeafe 0%, #eef2f6 220px, #f8fafc 100%);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(135deg, #0f294a 0%, #1d4e89 55%, #2563eb 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem 1.2rem;
+  border-bottom: 4px solid #143660;
+  box-shadow: 0 4px 12px rgba(15, 41, 74, 0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.85rem;
+  letter-spacing: 0.6px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.tagline {
+  margin: 0.3rem 0 0;
+  font-style: italic;
+  font-size: 0.94rem;
+  color: #dbeafe;
+}
+
+.meta-pills {
+  margin-top: 0.55rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pill {
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.3px;
+}
+
+main {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+section {
+  background: #ffffff;
+  padding: 0.8rem 1.05rem 1rem;
+  margin-bottom: 12px;
+  border: 1px solid #cbd5e1;
+  border-top: 3px solid #1d4e89;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+
+h2 {
+  margin: 0 0 0.7rem;
+  font-size: 1.15rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+  align-items: stretch;
+}
+
+.cell {
+  margin: 0;
+  padding: 9px 11px;
+  background: #f8fafc;
+  border: 1px solid #dce2ea;
+  border-radius: 6px;
+  min-width: 0;
+  overflow: hidden;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.cell:hover {
+  border-color: #60a5fa;
+  box-shadow: 0 2px 6px rgba(29, 78, 137, 0.08);
+  transform: translateY(-1px);
+}
+
+.child-card {
+  background: #ffffff;
+  box-shadow: none;
+}
+
+.child-card:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.accent-card {
+  background: #f8faff;
+  border-left: 3px solid #3b82f6;
+}
+
+.span2 { grid-column: span 2; }
+.span3 { grid-column: span 3; }
+
+.highlight-card {
+  background: linear-gradient(90deg, #eff6ff 0%, #f8fafc 100%);
+  border-left: 4px solid #2563eb;
+}
+
+#student-badge {
+  color: #1d4e89;
+  font-weight: bold;
+  background: linear-gradient(90deg, #e0f2fe 0%, #f0f9ff 100%);
+  border-left: 4px solid #1d4e89;
+}
+
+footer {
+  text-align: center;
+  padding: 0.7rem;
+  color: #475569;
+  font-size: 0.86rem;
+  border-top: 1px solid #e2e8f0;
+  background: #f1f5f9;
+}
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .span3 { grid-column: span 2; }
+}
+
+@media (max-width: 520px) {
+  .grid { grid-template-columns: 1fr; }
+  .span2, .span3 { grid-column: auto; }
+}
+
+@page {
+  size: A4 landscape;
+  margin: 7mm;
+}
+
+@media print {
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  html, body {
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    font-size: 9.5pt;
+    line-height: 1.32;
+  }
+
+  header {
+    padding: 7pt 10pt;
+    margin-bottom: 7pt;
+    border-bottom: 2pt solid #143660;
+    box-shadow: none;
+  }
+
+  header h1 {
+    font-size: 16pt;
+    text-shadow: none;
+  }
+
+  .tagline {
+    font-size: 9.5pt;
+    margin-top: 2pt;
+  }
+
+  .meta-pills {
+    margin-top: 4pt;
+    gap: 5pt;
+  }
+
+  .pill {
+    font-size: 7.5pt;
+    padding: 1pt 7pt;
+  }
+
+  main {
+    max-width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+  section {
+    padding: 6pt 8pt 7pt;
+    margin-bottom: 7pt;
+    border-radius: 3pt;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  h2 {
+    font-size: 11pt;
+    margin: 0 0 5pt;
+    padding-bottom: 2pt;
+  }
+
+  .grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 5pt;
+  }
+
+  .span2 { grid-column: span 2 !important; }
+  .span3 { grid-column: span 3 !important; }
+
+  .cell {
+    padding: 5pt 7pt;
+    border-radius: 2pt;
+    box-shadow: none;
+    transform: none;
+  }
+
+  footer {
+    padding: 3pt 0 0;
+    margin: 0;
+    font-size: 8.5pt;
+    background: #ffffff;
+    border-top: none;
+  }
+}
